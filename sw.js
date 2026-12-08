@@ -1,8 +1,8 @@
 // Offline cache for the Eastchester Irish Club app.
 // Bump VERSION whenever words.js or the pages change so phones pick up the update.
-const VERSION = 'eic-v1';
+const VERSION = 'eic-v2';
 const FILES = ['./', './index.html', './game.html', './words.js', './manifest.webmanifest',
-  './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png'];
+  './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
