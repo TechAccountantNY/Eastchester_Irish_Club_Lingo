@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eastchester Irish Club</title>
+<meta name="theme-color" content="#0d6a3d">
+<meta name="description" content="Irish words and phrases study guide and quiz for the Eastchester Irish Club.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Irish Club">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f3ea;--card:#fff;--ink:#17261d;--mute:#5d6c63;--green:#0d6a3d;--green2:#0a4f2e;--gold:#e0a82e;--line:#e3dccb;--ok:#1d7f46;--bad:#b3261e;--say:#7a4b00}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1712;--card:#16231b;--ink:#e6eee8;--mute:#9db0a4;--line:#26382d;--green:#5fc68f;--say:#f0c46a}}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--green)}
+.ga{font-family:Literata,Georgia,serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+header{background:linear-gradient(160deg,#1a8352,#0a4f2e);color:#fff;padding:calc(env(safe-area-inset-top) + 14px) 18px 16px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:40px;height:40px;border-radius:10px}
+.brand h1{font:700 21px/1.1 Literata,serif;margin:0}
+.brand p{margin:2px 0 0;font-size:14px;color:#cfe6d8}
+.count{margin-top:12px;background:rgba(255,255,255,.12);border-radius:12px;padding:8px 12px;font-size:15px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.count b{color:#ffd27a}
+
+main{padding:14px 14px calc(86px + env(safe-area-inset-bottom));max-width:760px;margin:0 auto}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav.tabs button{border:0;background:none;padding:10px 4px 9px;font-size:13px;font-weight:600;color:var(--mute);display:flex;flex-direction:column;align-items:center;gap:2px;min-height:56px}
+nav.tabs button svg{width:22px;height:22px}
+nav.tabs button[aria-selected=true]{color:var(--green)}
+.view[hidden]{display:none}
+
+/* Learn */
+.search{width:100%;font:16px inherit;font-family:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-height:46px}
+.search:focus,select:focus,button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 4px;scrollbar-width:none;margin:0 -14px;padding-left:14px;padding-right:14px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);padding:7px 12px;border-radius:99px;font-size:14px;font-weight:600;min-height:38px}
+.chip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--bg)}
+.meta{font-size:14px;color:var(--mute);margin:6px 2px 4px;display:flex;justify-content:space-between;gap:8px}
+.meta button{border:0;background:none;color:var(--green);font-weight:600;padding:0}
+h2.sec{font:700 20px/1.2 Literata,serif;color:var(--green);margin:22px 2px 8px}
+.w{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px;margin-bottom:10px}
+.w .ga{font-size:21px;font-weight:700;line-height:1.25}
+.say{display:inline-block;margin-top:3px;font-size:16px;font-weight:600;color:var(--say);letter-spacing:.2px}
+.say::before{content:"say: ";font-weight:400;color:var(--mute)}
+.w .en{font-size:17px;margin-top:4px}
+.w .note{font-size:15px;color:var(--mute);margin-top:6px}
+.w .links{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;font-size:14px}
+.empty{color:var(--mute);padding:30px 4px}
+
+/* Flashcards */
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+select{font:16px inherit;font-family:inherit;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px;flex:1}
+.btn{border:0;background:var(--green);color:#fff;font-weight:700;padding:12px 18px;border-radius:12px;min-height:46px}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.card{margin:14px 0;background:var(--card);border:1px solid var(--line);border-radius:20px;min-height:290px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 18px;cursor:pointer;user-select:none;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+.card .ga{font-size:clamp(26px,8vw,38px);font-weight:700;line-height:1.15}
+.card .say{font-size:19px;margin-top:10px}
+.card .en{font-size:22px;margin-top:14px;font-weight:600}
+.card .hint{font-size:14px;color:var(--mute);margin-top:18px}
+.card .note{font-size:15px;color:var(--mute);margin-top:10px;max-width:46ch}
+.row{display:flex;gap:10px}
+.row .btn{flex:1}
+.progress{font-size:14px;color:var(--mute);text-align:center}
+
+/* Quiz */
+.qhead{display:flex;justify-content:space-between;font-size:15px;color:var(--mute);margin:6px 2px}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
+.prompt{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 16px;margin:14px 0;text-align:center}
+.prompt .k{font-size:14px;color:var(--mute)}
+.prompt .q{font-size:clamp(24px,7vw,34px);font-weight:700;margin-top:4px;line-height:1.2}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:13px 15px;font-size:17px;min-height:54px}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--card))}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--card))}
+.feedback{margin:12px 2px;font-size:16px;min-height:24px}
+.feedback b{color:var(--ok)}.feedback b.no{color:var(--bad)}
+.result{text-align:center;padding:20px 8px}
+.result .big{font:700 54px/1 Literata,serif;color:var(--green)}
+.result p{font-size:18px}
+
+/* Key */
+.key{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.key table{width:100%;border-collapse:collapse;font-size:16px}
+.key td{padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.key td:first-child{font-weight:700;color:var(--say);white-space:nowrap;width:5.5em}
+.key h3{font:700 18px Literata,serif;margin:18px 0 6px;color:var(--green)}
+.key p{margin:8px 0}
+.small{font-size:14px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="icons/icon-192.png" alt=""><div><h1>Eastchester Irish Club</h1><p>Gaeilge study guide &amp; quiz</p></div></div>
+  <div class="count" id="count"></div>
+</header>
+
+<main>
+<section class="view" id="v-learn" aria-label="Learn">
+  <input class="search" id="q" type="search" placeholder="Search Irish or English…" aria-label="Search words">
+  <div class="chips" id="chips"></div>
+  <div class="meta"><span id="n"></span><button type="button" id="toKey">How to read “say”</button></div>
+  <div id="list"></div>
+</section>
+
+<section class="view" id="v-cards" aria-label="Flashcards" hidden>
+  <div class="toolbar"><select id="cSec" aria-label="Section"></select><select id="cDir" aria-label="Card front"><option value="ga">Irish first</option><option value="en">English first</option></select></div>
+  <div class="card" id="card" role="button" tabindex="0" aria-live="polite"></div>
+  <div class="row"><button class="btn ghost" id="cPrev" type="button">‹ Back</button><button class="btn ghost" id="cShuf" type="button">Shuffle</button><button class="btn" id="cNext" type="button">Next ›</button></div>
+  <p class="progress" id="cProg"></p>
+</section>
+
+<section class="view" id="v-quiz" aria-label="Quick quiz" hidden>
+  <div id="quiz"></div>
+</section>
+
+<section class="view" id="v-key" aria-label="Pronunciation key" hidden>
+  <div class="key">
+    <p><b>The “say” line</b> is an English-style spelling to help you sound out each word. <b>CAPITALS</b> show the stressed syllable. It's approximate: always check with the <b>Hear it</b> recordings by native speakers.</p>
+    <p class="small">Respellings follow <b>Connacht</b> (Galway) pronunciation where a source has it. They're converted from published IPA transcriptions (Wiktionary, via kaikki.org and WikiPron). A few use Munster or Ulster sounds and say so. Entries with no published transcription show only the recording link.</p>
+    <h3>Vowels</h3>
+    <table>
+      <tr><td>aw</td><td>as in <i>law</i> — <span class="ga">slán</span> = slawn</td></tr>
+      <tr><td>a / ah</td><td>as in <i>cat</i> / <i>father</i></td></tr>
+      <tr><td>ay</td><td>as in <i>day</i> — <span class="ga">céad</span> = kayd</td></tr>
+      <tr><td>e / eh</td><td>as in <i>bed</i></td></tr>
+      <tr><td>ee</td><td>as in <i>see</i> — <span class="ga">naoi</span> = nee</td></tr>
+      <tr><td>i / ih</td><td>as in <i>sit</i></td></tr>
+      <tr><td>oh</td><td>as in <i>go</i> — <span class="ga">mór</span> = mohr</td></tr>
+      <tr><td>o</td><td>as in <i>pot</i></td></tr>
+      <tr><td>oo</td><td>as in <i>moon</i></td></tr>
+      <tr><td>u</td><td>as in <i>put</i></td></tr>
+      <tr><td>uh</td><td>the quick “a” in <i>about</i></td></tr>
+      <tr><td>ow / eye</td><td>as in <i>cow</i> / <i>eye</i></td></tr>
+    </table>
+    <h3>Consonants to watch</h3>
+    <table>
+      <tr><td>kh</td><td>throaty, like <i>loch</i> in Scottish English — <span class="ga">amach</span></td></tr>
+      <tr><td>gh</td><td>a soft, gargled g (the voiced version of kh)</td></tr>
+      <tr><td>ch / tch</td><td>as in <i>church</i> — Irish slender “t” sounds close to this</td></tr>
+      <tr><td>j</td><td>as in <i>jam</i> — Irish slender “d” sounds close to this</td></tr>
+      <tr><td>w / v</td><td>“bh” and “mh” are usually w or v — <span class="ga">mhaith</span> = wah</td></tr>
+      <tr><td>h</td><td>“th” and “sh” at the start usually sound like h</td></tr>
+    </table>
+    <h3>Irish has no single “yes” or “no”</h3>
+    <p>You answer by repeating the verb: “<span class="ga">An bhfuil ocras ort?</span>” — “<span class="ga">Tá.</span>” (<a href="https://www.teanglann.ie/en/eid/yes" target="_blank" rel="noopener">source</a>)</p>
+    <p class="small">Word list checked against Foras na Gaeilge's dictionaries (focloir.ie, teanglann.ie) and other named sources linked on every entry.</p>
+  </div>
+</section>
+</main>
+
+<nav class="tabs" role="tablist">
+  <button role="tab" data-v="learn" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>Learn</button>
+  <button role="tab" data-v="cards" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>Flashcards</button>
+  <button role="tab" data-v="quiz" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg>Quiz</button>
+  <button role="tab" data-v="key" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h3l3-7 4 14 3-7h3"/></svg>Say it</button>
+</nav>
+
+<script src="words.js"></script>
+<script>
+{
+const ORDER=['Greetings & Courtesy','Conversation','Numbers','Days & Time','Months & Seasons','Signs & Getting Around','Food & Drink','Weather','People & Family','Places','Language & Identity','Music & Dance','Sport','Government','Festivals & Folklore','Irish Words in English'];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const host=u=>{try{return new URL(u).hostname.replace('www.','')}catch(e){return 'source'}};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+/* countdown to 11 Feb 2027 */
+(function(){
+  const now=new Date(),start=new Date(2027,1,11),end=new Date(2027,1,18);
+  const day=864e5,today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  const d=Math.round((start-today)/day);
+  let t;
+  if(d>1)t=`<span><b>${d} days</b> to Ireland</span><span>11–18 Feb 2027</span>`;
+  else if(d===1)t=`<span><b>Tomorrow!</b> Ádh mór on the trip!</span><span>11–18 Feb 2027</span>`;
+  else if(today<=end)t=`<span><b>Fáilte!</b> You're in Ireland</span>`;
+  else t=`<span>Trip: 11–18 Feb 2027</span>`;
+  $('#count').innerHTML=t;
+})();
+
+/* tabs */
+const tabs=[...document.querySelectorAll('nav.tabs button')];
+function show(v){tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!=='v-'+v);if(v==='quiz'&&!qs)quizSetup();window.scrollTo(0,0)}
+tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.v)));
+$('#toKey').addEventListener('click',()=>show('key'));
+
+/* Learn */
+let sec='All';
+function drawChips(){$('#chips').innerHTML=['All',...ORDER].map(s=>`<button type="button" class="chip" aria-pressed="${s===sec}" data-s="${esc(s)}">${esc(s)}</button>`).join('')}
+function entry(e){return `<article class="w"><div class="ga" lang="ga">${esc(e.ga)}</div>${e.say?`<div class="say">${esc(e.say)}</div>`:''}<div class="en">${esc(e.en)}</div>${e.note?`<div class="note">${esc(e.note)}</div>`:''}${e.sayNote?`<div class="note">${esc(e.sayNote)}</div>`:''}<div class="links">${e.audio?`<a href="${esc(e.audio)}" target="_blank" rel="noopener">▶ Hear it</a>`:''}<a href="${esc(e.src)}" target="_blank" rel="noopener">Source: ${esc(host(e.src))}</a>${e.src2?`<a href="${esc(e.src2)}" target="_blank" rel="noopener">Also: ${esc(host(e.src2))}</a>`:''}</div></article>`}
+function drawList(){
+  const t=norm($('#q').value.trim());
+  const rows=WORDS.filter(e=>(sec==='All'||e.section===sec)&&(!t||norm(e.ga+' '+e.en+' '+(e.say||'')+' '+e.note).includes(t)));
+  $('#n').textContent=`${rows.length} of ${WORDS.length} words`;
+  if(!rows.length){$('#list').innerHTML='<p class="empty">No matches. Try another spelling, or leave out the accents (fadas).</p>';return}
+  $('#list').innerHTML=ORDER.map(s=>{const r=rows.filter(e=>e.section===s);return r.length?`<h2 class="sec">${esc(s)}</h2>`+r.map(entry).join(''):''}).join('');
+}
+$('#chips').addEventListener('click',ev=>{const b=ev.target.closest('.chip');if(!b)return;sec=b.dataset.s;drawChips();drawList()});
+$('#q').addEventListener('input',drawList);
+drawChips();drawList();
+
+/* Flashcards */
+const secOpts=['All',...ORDER].map(s=>`<option>${esc(s)}</option>`).join('');
+$('#cSec').innerHTML=secOpts;
+let deck=[],ci=0,flipped=false;
+function buildDeck(){const s=$('#cSec').value;deck=WORDS.filter(e=>s==='All'||e.section===s);ci=0;flipped=false;drawCard()}
+function drawCard(){
+  const e=deck[ci];if(!e){$('#card').innerHTML='<p>No cards.</p>';return}
+  const gaFirst=$('#cDir').value==='ga';
+  const front=gaFirst?`<div class="ga" lang="ga">${esc(e.ga)}</div>${e.say?`<div class="say">${esc(e.say)}</div>`:''}`:`<div class="en">${esc(e.en)}</div>`;
+  const back=gaFirst?`<div class="en">${esc(e.en)}</div>`:`<div class="ga" lang="ga">${esc(e.ga)}</div>${e.say?`<div class="say">${esc(e.say)}</div>`:''}`;
+  $('#card').innerHTML=front+(flipped?back+(e.note?`<div class="note">${esc(e.note)}</div>`:''):`<div class="hint">Tap to flip</div>`);
+  $('#cProg').textContent=`${ci+1} / ${deck.length} · ${e.section}`;
+}
+$('#card').addEventListener('click',()=>{flipped=!flipped;drawCard()});
+$('#card').addEventListener('keydown',ev=>{if(ev.key===' '||ev.key==='Enter'){ev.preventDefault();flipped=!flipped;drawCard()}});
+$('#cNext').addEventListener('click',()=>{ci=(ci+1)%deck.length;flipped=false;drawCard()});
+$('#cPrev').addEventListener('click',()=>{ci=(ci-1+deck.length)%deck.length;flipped=false;drawCard()});
+$('#cShuf').addEventListener('click',()=>{deck=shuffle(deck);ci=0;flipped=false;drawCard()});
+$('#cSec').addEventListener('change',buildDeck);$('#cDir').addEventListener('change',()=>{flipped=false;drawCard()});
+let sx=null;$('#card').addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+$('#card').addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>60){e.preventDefault();ci=(ci+(dx<0?1:-1)+deck.length)%deck.length;flipped=false;drawCard()}});
+buildDeck();
+
+/* Quiz */
+let qs=null;
+// pool for distractors: same section first, never the same English/Irish text
+function makeQ(e,dir){
+  const key=dir==='ga'?'en':'ga';
+  const core=s=>norm(s).replace(/\(.*?\)/g,'').replace(/[^a-z0-9 ]/g,'').trim();
+  const clash=x=>{const a=core(x.en),b=core(e.en);return a===b||a.includes(b)||b.includes(a)||norm(x.ga)===norm(e.ga)};
+  const ok=x=>x!==e&&!clash(x)&&!x.ga.includes('___');
+  const same=shuffle(WORDS.filter(x=>ok(x)&&x.section===e.section));
+  const other=shuffle(WORDS.filter(x=>ok(x)&&x.section!==e.section));
+  const picks=[];for(const x of [...same,...other]){if(picks.length===3)break;if(!picks.some(p=>norm(p[key])===norm(x[key])))picks.push(x)}
+  return {e,dir,opts:shuffle([e,...picks])};
+}
+function quizSetup(){
+  qs={stage:'setup'};
+  $('#quiz').innerHTML=`<div class="prompt"><div class="q ga">Quick Quiz</div><p class="small">10 questions · multiple choice</p></div>
+  <div class="opts">
+   <label class="small" for="qSec">Section</label><select id="qSec">${secOpts}</select>
+   <label class="small" for="qDir">Question type</label><select id="qDir"><option value="mix">Mixed</option><option value="ga">Irish → English</option><option value="en">English → Irish</option></select>
+   <button class="btn" id="qGo" type="button">Start quiz</button></div>`;
+  $('#qGo').addEventListener('click',()=>{
+    const s=$('#qSec').value,d=$('#qDir').value;
+    const pool=shuffle(WORDS.filter(e=>s==='All'||e.section===s)).slice(0,10);
+    qs={stage:'play',i:0,score:0,streak:0,best:0,s,d,qs:pool.map(e=>makeQ(e,d==='mix'?(Math.random()<.5?'ga':'en'):d))};
+    drawQ();
+  });
+}
+function drawQ(){
+  const Q=qs.qs[qs.i];
+  const pct=qs.i/qs.qs.length*100;
+  const prompt=Q.dir==='ga'?`<div class="k">What does this mean?</div><div class="q ga" lang="ga">${esc(Q.e.ga)}</div>${Q.e.say?`<div class="say">${esc(Q.e.say)}</div>`:''}`:`<div class="k">How do you say it in Irish?</div><div class="q">${esc(Q.e.en)}</div>`;
+  $('#quiz').innerHTML=`<div class="qhead"><span>Question ${qs.i+1} of ${qs.qs.length}</span><span>Score ${qs.score} · Streak ${qs.streak}</span></div><div class="bar"><i style="width:${pct}%"></i></div>
+  <div class="prompt">${prompt}</div>
+  <div class="opts">${Q.opts.map((o,k)=>`<button type="button" class="opt ${Q.dir==='en'?'ga':''}" data-k="${k}" ${Q.dir==='en'?'lang="ga"':''}>${esc(Q.dir==='ga'?o.en:o.ga)}</button>`).join('')}</div>
+  <div class="feedback" id="fb" aria-live="polite"></div>`;
+  document.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>answer(+b.dataset.k)));
+}
+function answer(k){
+  const Q=qs.qs[qs.i];if(Q.done)return;Q.done=true;
+  const right=Q.opts[k]===Q.e;Q.wrong=!right;
+  document.querySelectorAll('.opt').forEach((b,i)=>{b.disabled=true;if(Q.opts[i]===Q.e)b.classList.add('right');else if(i===k)b.classList.add('wrong')});
+  if(right){qs.score++;qs.streak++;qs.best=Math.max(qs.best,qs.streak)}else qs.streak=0;
+  const ans=`<span class="ga" lang="ga">${esc(Q.e.ga)}</span>${Q.e.say?` (<span class="say" style="display:inline">${esc(Q.e.say)}</span>)`:''} = ${esc(Q.e.en)}`;
+  $('#fb').innerHTML=(right?'<b>Ar fheabhas!</b> ':'<b class="no">Not quite.</b> ')+ans+`<div style="margin-top:12px"><button class="btn" id="qNext" type="button">${qs.i+1<qs.qs.length?'Next question':'See score'}</button></div>`;
+  $('#qNext').addEventListener('click',()=>{qs.i++;qs.i<qs.qs.length?drawQ():done()});
+  $('#qNext').focus();
+}
+function done(){
+  const n=qs.qs.length,s=qs.score;
+  const msg=s===n?'Ar fheabhas! Perfect score.':s>=n*.7?'Go hiontach! Great work.':s>=n*.4?'Go maith! Keep practising.':'Keep going — every word counts.';
+  $('#quiz').innerHTML=`<div class="result"><div class="big">${s} / ${n}</div><p>${esc(msg)}</p><p class="small">Best streak: ${qs.best}</p></div>
+  <div class="opts"><button class="btn" id="qAgain" type="button">Play again</button><button class="btn ghost" id="qNew" type="button">Change settings</button></div>
+  <div id="missed"></div>`;
+  const missed=qs.qs.filter(Q=>Q.wrong);
+  if(missed.length)$('#missed').innerHTML='<h2 class="sec">Review these</h2>'+missed.map(Q=>entry(Q.e)).join('');
+  $('#qAgain').addEventListener('click',()=>{const {s:sec,d}=qs;const pool=shuffle(WORDS.filter(e=>sec==='All'||e.section===sec)).slice(0,10);qs={stage:'play',i:0,score:0,streak:0,best:0,s:sec,d,qs:pool.map(e=>makeQ(e,d==='mix'?(Math.random()<.5?'ga':'en'):d))};drawQ()});
+  $('#qNew').addEventListener('click',quizSetup);
+}
+}
+</script>
+<script>
+if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
+</script>
+</body>
+</html>

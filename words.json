@@ -1,0 +1,1986 @@
+[
+ {
+  "id": 2,
+  "section": "Greetings & Courtesy",
+  "ga": "Dia duit",
+  "en": "hello",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/hello",
+  "say": "jee-uh ditch"
+ },
+ {
+  "id": 3,
+  "section": "Greetings & Courtesy",
+  "ga": "Dia is Muire duit",
+  "en": "hello (reply)",
+  "note": "fuller reply form",
+  "src": "https://www.focloir.ie/en/dictionary/ei/hello",
+  "say": "jee-uh is MIH-ruh ditch"
+ },
+ {
+  "id": 4,
+  "section": "Greetings & Courtesy",
+  "ga": "Oíche mhaith",
+  "en": "good night",
+  "note": "Said when leaving or going to bed (\"oíche mhaith agat\").",
+  "src": "https://www.teanglann.ie/en/eid/night",
+  "say": "EE-huh wah"
+ },
+ {
+  "id": 5,
+  "section": "Greetings & Courtesy",
+  "ga": "Slán",
+  "en": "goodbye",
+  "note": "\"Slán agat!\" and \"Slán leat!\" both mean goodbye.",
+  "src": "https://www.teanglann.ie/en/fgb/slán",
+  "audio": "https://www.teanglann.ie/en/fuaim/sl%C3%A1n",
+  "say": "slawn"
+ },
+ {
+  "id": 6,
+  "section": "Greetings & Courtesy",
+  "ga": "Slán abhaile",
+  "en": "safe home",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/fgb/slán",
+  "say": "slawn uh-WAH-luh"
+ },
+ {
+  "id": 7,
+  "section": "Greetings & Courtesy",
+  "ga": "Slán agat go fóill",
+  "en": "goodbye for now",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/goodbye",
+  "say": "slawn AW-guht guh fohl"
+ },
+ {
+  "id": 8,
+  "section": "Greetings & Courtesy",
+  "ga": "Conas tá tú?",
+  "en": "how are you?",
+  "note": "Common in Munster (the south).",
+  "src": "https://www.teanglann.ie/en/eid/how",
+  "say": "KU-nuhs taw too",
+  "sayNote": "Part of this uses Munster pronunciation (no Connacht source found).",
+  "src2": "https://omniglot.com/language/phrases/irish.php"
+ },
+ {
+  "id": 9,
+  "section": "Greetings & Courtesy",
+  "ga": "Cén chaoi a bhfuil tú?",
+  "en": "how are you?",
+  "note": "Common in Connacht (Galway and the west).",
+  "src": "https://www.teanglann.ie/en/eid/how",
+  "say": "kayn khee uh wil too",
+  "src2": "https://omniglot.com/language/phrases/irish.php"
+ },
+ {
+  "id": 10,
+  "section": "Greetings & Courtesy",
+  "ga": "Cad é mar atá tú?",
+  "en": "how are you?",
+  "note": "Common in Ulster (the north).",
+  "src": "https://www.teanglann.ie/en/eid/how",
+  "say": "kad ay mar uh-TAW too",
+  "src2": "https://omniglot.com/language/phrases/irish.php"
+ },
+ {
+  "id": 11,
+  "section": "Greetings & Courtesy",
+  "ga": "Gabh mo leithscéal",
+  "en": "excuse me / sorry",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/excuse",
+  "say": "goh muh LESH-kayl"
+ },
+ {
+  "id": 12,
+  "section": "Greetings & Courtesy",
+  "ga": "Go raibh maith agat",
+  "en": "thank you",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/thank%20you",
+  "say": "guh roh mah AW-guht"
+ },
+ {
+  "id": 13,
+  "section": "Greetings & Courtesy",
+  "ga": "Go raibh míle maith agat",
+  "en": "thank you very much",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/thank%20you",
+  "say": "guh roh MEE-luh mah AW-guht"
+ },
+ {
+  "id": 14,
+  "section": "Greetings & Courtesy",
+  "ga": "Maidin mhaith",
+  "en": "good morning",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/morning",
+  "say": "MAH-juhn wah"
+ },
+ {
+  "id": 15,
+  "section": "Greetings & Courtesy",
+  "ga": "Le do thoil",
+  "en": "please",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/please",
+  "say": "leh duh hil"
+ },
+ {
+  "id": 16,
+  "section": "Greetings & Courtesy",
+  "ga": "Tá brón orm",
+  "en": "I'm sorry",
+  "note": "Also: tá mé buartha.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/sorry",
+  "say": "taw brohn OH-ruhm"
+ },
+ {
+  "id": 17,
+  "section": "Greetings & Courtesy",
+  "ga": "Fáilte",
+  "en": "welcome",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/welcome",
+  "audio": "https://www.teanglann.ie/en/fuaim/f%C3%A1ilte",
+  "say": "FAWL-chuh"
+ },
+ {
+  "id": 18,
+  "section": "Greetings & Courtesy",
+  "ga": "Fáilte romhat",
+  "en": "you're welcome",
+  "note": "A reply to \"go raibh maith agat\".",
+  "src": "https://www.teanglann.ie/en/eid/thank%20you",
+  "say": "FAWL-chuh root"
+ },
+ {
+  "id": 19,
+  "section": "Greetings & Courtesy",
+  "ga": "Céad míle fáilte",
+  "en": "a hearty welcome",
+  "note": "Literally \"a hundred thousand welcomes\" (céad = 100, míle = 1,000).",
+  "src": "https://www.teanglann.ie/en/eid/welcome",
+  "say": "kayd MEE-luh FAWL-chuh"
+ },
+ {
+  "id": 20,
+  "section": "Greetings & Courtesy",
+  "ga": "Sláinte",
+  "en": "cheers! (a toast)",
+  "note": "The word also means \"health\".",
+  "src": "https://www.focloir.ie/en/dictionary/ei/cheers",
+  "audio": "https://www.teanglann.ie/en/fuaim/sl%C3%A1inte",
+  "say": "SLAN-chuh"
+ },
+ {
+  "id": 21,
+  "section": "Greetings & Courtesy",
+  "ga": "Ádh mór",
+  "en": "good luck",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/luck",
+  "say": "aw mohr"
+ },
+ {
+  "id": 22,
+  "section": "Greetings & Courtesy",
+  "ga": "Go n-éirí an t-ádh leat",
+  "en": "good luck (to you)",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/luck"
+ },
+ {
+  "id": 23,
+  "section": "Conversation",
+  "ga": "Cad is ainm duit?",
+  "en": "what's your name?",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/name",
+  "say": "kad is AH-nuhm ditch"
+ },
+ {
+  "id": 24,
+  "section": "Conversation",
+  "ga": "___ is ainm dom",
+  "en": "my name is ___",
+  "note": "Example: \"Úna is ainm dom.\"",
+  "src": "https://www.focloir.ie/en/dictionary/ei/name",
+  "say": "is AH-nuhm duhm"
+ },
+ {
+  "id": 25,
+  "section": "Conversation",
+  "ga": "Tuigim",
+  "en": "I understand",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/understand",
+  "audio": "https://www.teanglann.ie/en/fuaim/tuigim",
+  "say": "TIH-gim"
+ },
+ {
+  "id": 26,
+  "section": "Conversation",
+  "ga": "Ní thuigim",
+  "en": "I don't understand",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/understand",
+  "say": "nee HIH-gim"
+ },
+ {
+  "id": 27,
+  "section": "Signs & Getting Around",
+  "ga": "Cá bhfuil an leithreas?",
+  "en": "where is the toilet?",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/toilet"
+ },
+ {
+  "id": 28,
+  "section": "Signs & Getting Around",
+  "ga": "leithreas",
+  "en": "toilet",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/toilet",
+  "audio": "https://www.teanglann.ie/en/fuaim/leithreas"
+ },
+ {
+  "id": 29,
+  "section": "Food & Drink",
+  "ga": "uisce",
+  "en": "water",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/fgb/uisce",
+  "audio": "https://www.teanglann.ie/en/fuaim/uisce",
+  "say": "ISH-kuh"
+ },
+ {
+  "id": 30,
+  "section": "Irish Words in English",
+  "ga": "bean sí",
+  "en": "banshee",
+  "note": "English \"banshee\" comes from Irish: bean = woman, sí = fairy.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/banshee",
+  "src2": "https://www.etymonline.com/word/banshee",
+  "say": "ban shee"
+ },
+ {
+  "id": 31,
+  "section": "Irish Words in English",
+  "ga": "smidiríní",
+  "en": "smithereens",
+  "note": "English \"smithereens\" comes from Irish smidirín, \"a small fragment\" (plural smidiríní).",
+  "src": "https://www.focloir.ie/en/dictionary/ei/smithereens",
+  "src2": "https://www.etymonline.com/word/smithereens",
+  "audio": "https://www.teanglann.ie/en/fuaim/smidir%C3%ADn%C3%AD"
+ },
+ {
+  "id": 32,
+  "section": "Irish Words in English",
+  "ga": "go leor",
+  "en": "enough; plenty",
+  "note": "English \"galore\" comes from Irish \"go leor\".",
+  "src": "https://www.etymonline.com/word/galore",
+  "say": "guh lohr"
+ },
+ {
+  "id": 33,
+  "section": "Irish Words in English",
+  "ga": "sluagh-ghairm",
+  "en": "battle cry (Gaelic)",
+  "note": "English \"slogan\" comes from this Gaelic word: sluagh = army, host; gairm = a cry.",
+  "src": "https://www.etymonline.com/word/slogan"
+ },
+ {
+  "id": 34,
+  "section": "Irish Words in English",
+  "ga": "seamróg",
+  "en": "shamrock",
+  "note": "English \"shamrock\" comes from Irish \"seamróg\".",
+  "src": "https://www.teanglann.ie/en/fgb/seamr%C3%B3g",
+  "src2": "https://www.etymonline.com/word/shamrock",
+  "audio": "https://www.teanglann.ie/en/fuaim/seamr%C3%B3g",
+  "say": "SHAM-rohg"
+ },
+ {
+  "id": 35,
+  "section": "Irish Words in English",
+  "ga": "bróg",
+  "en": "shoe",
+  "note": "English \"brogue\" (a sturdy shoe) comes from this word.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/shoe",
+  "src2": "https://www.etymonline.com/word/brogue",
+  "audio": "https://www.teanglann.ie/en/fuaim/br%C3%B3g",
+  "say": "brohg"
+ },
+ {
+  "id": 36,
+  "section": "Festivals & Folklore",
+  "ga": "leipreachán",
+  "en": "leprechaun",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/fgb/leipreach%C3%A1n"
+ },
+ {
+  "id": 37,
+  "section": "Conversation",
+  "ga": "An bhfuil Béarla agat?",
+  "en": "do you speak English?",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/English",
+  "say": "uhn wil BAYR-luh AW-guht"
+ },
+ {
+  "id": 38,
+  "section": "Language & Identity",
+  "ga": "Béarla",
+  "en": "English (language)",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/English",
+  "audio": "https://www.teanglann.ie/en/fuaim/b%C3%A9arla",
+  "say": "BAYR-luh"
+ },
+ {
+  "id": 39,
+  "section": "Conversation",
+  "ga": "An bhfuil ocras ort?",
+  "en": "are you hungry?",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/fgb/ocras",
+  "say": "uhn wil OK-ruhs ort"
+ },
+ {
+  "id": 40,
+  "section": "Conversation",
+  "ga": "ocras",
+  "en": "hunger",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/fgb/ocras",
+  "audio": "https://www.teanglann.ie/en/fuaim/ocras",
+  "say": "OK-ruhs"
+ },
+ {
+  "id": 41,
+  "section": "Conversation",
+  "ga": "Tá an-tart orm",
+  "en": "I'm very thirsty",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/thirsty"
+ },
+ {
+  "id": 42,
+  "section": "Conversation",
+  "ga": "tuirseach",
+  "en": "tired",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/tired",
+  "audio": "https://www.teanglann.ie/en/fuaim/tuirseach",
+  "say": "TUR-suhkh"
+ },
+ {
+  "id": 43,
+  "section": "Conversation",
+  "ga": "Táim tugtha traochta!",
+  "en": "I'm tired out!",
+  "note": "Táim (I am) is mainly a Munster form.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/tired",
+  "say": "tawm TU-kuh TREEKH-tuh",
+  "sayNote": "Part of this uses Ulster pronunciation (no Connacht source found).",
+  "src2": "https://kaikki.org/dictionary/Irish/meaning/t/t%C3%A1/t%C3%A1im.html"
+ },
+ {
+  "id": 44,
+  "section": "Conversation",
+  "ga": "go mall",
+  "en": "slowly",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/slowly",
+  "say": "guh mawl"
+ },
+ {
+  "id": 45,
+  "section": "Irish Words in English",
+  "ga": "bog",
+  "en": "soft, moist",
+  "note": "English \"bog\" comes from Irish/Gaelic \"bogach\", from the adjective \"bog\".",
+  "src": "https://www.etymonline.com/word/bog",
+  "audio": "https://www.teanglann.ie/en/fuaim/bog",
+  "say": "bog"
+ },
+ {
+  "id": 46,
+  "section": "Days & Time",
+  "ga": "Dé Luain",
+  "en": "on Monday",
+  "note": "The day itself: an Luan.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Monday",
+  "say": "jay loo-uhn"
+ },
+ {
+  "id": 47,
+  "section": "Days & Time",
+  "ga": "Dé Máirt",
+  "en": "on Tuesday",
+  "note": "The day itself: an Mháirt.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Tuesday",
+  "say": "jay mawrch"
+ },
+ {
+  "id": 48,
+  "section": "Days & Time",
+  "ga": "Dé Céadaoin",
+  "en": "on Wednesday",
+  "note": "The day itself: an Chéadaoin.",
+  "src": "https://www.teanglann.ie/en/eid/Wednesday",
+  "say": "jay KAY-deen"
+ },
+ {
+  "id": 49,
+  "section": "Days & Time",
+  "ga": "Déardaoin",
+  "en": "on Thursday",
+  "note": "The day itself: an Déardaoin.",
+  "src": "https://www.teanglann.ie/en/eid/Thursday",
+  "audio": "https://www.teanglann.ie/en/fuaim/d%C3%A9ardaoin",
+  "say": "jayr-DEEN"
+ },
+ {
+  "id": 50,
+  "section": "Days & Time",
+  "ga": "Dé hAoine",
+  "en": "on Friday",
+  "note": "The day itself: an Aoine.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Friday",
+  "say": "jay HEE-nuh"
+ },
+ {
+  "id": 51,
+  "section": "Days & Time",
+  "ga": "Dé Sathairn",
+  "en": "on Saturday",
+  "note": "The day itself: an Satharn.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Saturday"
+ },
+ {
+  "id": 52,
+  "section": "Days & Time",
+  "ga": "Dé Domhnaigh",
+  "en": "on Sunday",
+  "note": "The day itself: an Domhnach.",
+  "src": "https://www.teanglann.ie/en/eid/Sunday",
+  "say": "jay DOO-nuh"
+ },
+ {
+  "id": 53,
+  "section": "Months & Seasons",
+  "ga": "Eanáir",
+  "en": "January",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/January",
+  "audio": "https://www.teanglann.ie/en/fuaim/ean%C3%A1ir",
+  "say": "AH-nawr"
+ },
+ {
+  "id": 54,
+  "section": "Months & Seasons",
+  "ga": "Feabhra",
+  "en": "February",
+  "note": "Your trip month! \"mí Feabhra\" = the month of February.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/February",
+  "audio": "https://www.teanglann.ie/en/fuaim/feabhra",
+  "say": "FOW-ruh"
+ },
+ {
+  "id": 55,
+  "section": "Months & Seasons",
+  "ga": "Márta",
+  "en": "March",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/March",
+  "audio": "https://www.teanglann.ie/en/fuaim/m%C3%A1rta",
+  "say": "MAWR-tuh"
+ },
+ {
+  "id": 56,
+  "section": "Months & Seasons",
+  "ga": "Aibreán",
+  "en": "April",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/April",
+  "audio": "https://www.teanglann.ie/en/fuaim/aibre%C3%A1n",
+  "say": "EYEB-rawn"
+ },
+ {
+  "id": 57,
+  "section": "Months & Seasons",
+  "ga": "Bealtaine",
+  "en": "May",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/May",
+  "audio": "https://www.teanglann.ie/en/fuaim/bealtaine",
+  "say": "BAWL-tuh-nuh"
+ },
+ {
+  "id": 58,
+  "section": "Months & Seasons",
+  "ga": "Meitheamh",
+  "en": "June",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/June",
+  "audio": "https://www.teanglann.ie/en/fuaim/meitheamh",
+  "say": "MEH-huhv"
+ },
+ {
+  "id": 59,
+  "section": "Months & Seasons",
+  "ga": "Iúil",
+  "en": "July",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/July",
+  "audio": "https://www.teanglann.ie/en/fuaim/i%C3%BAil",
+  "say": "ool"
+ },
+ {
+  "id": 60,
+  "section": "Months & Seasons",
+  "ga": "Lúnasa",
+  "en": "August",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/August",
+  "audio": "https://www.teanglann.ie/en/fuaim/l%C3%BAnasa",
+  "say": "LOO-nuh-suh"
+ },
+ {
+  "id": 61,
+  "section": "Months & Seasons",
+  "ga": "Meán Fómhair",
+  "en": "September",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/September",
+  "say": "mawn FOO-wuhr"
+ },
+ {
+  "id": 62,
+  "section": "Months & Seasons",
+  "ga": "Deireadh Fómhair",
+  "en": "October",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/October",
+  "say": "JEH-ruh FOO-wuhr"
+ },
+ {
+  "id": 63,
+  "section": "Months & Seasons",
+  "ga": "Samhain",
+  "en": "November",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/November",
+  "audio": "https://www.teanglann.ie/en/fuaim/samhain",
+  "say": "sown"
+ },
+ {
+  "id": 64,
+  "section": "Months & Seasons",
+  "ga": "Mí na Nollag",
+  "en": "December",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/December",
+  "say": "mee nuh NOH-luhk"
+ },
+ {
+  "id": 65,
+  "section": "Months & Seasons",
+  "ga": "earrach",
+  "en": "spring",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/spring",
+  "audio": "https://www.teanglann.ie/en/fuaim/earrach",
+  "say": "AH-ruhkh"
+ },
+ {
+  "id": 66,
+  "section": "Months & Seasons",
+  "ga": "samhradh",
+  "en": "summer",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/summer",
+  "audio": "https://www.teanglann.ie/en/fuaim/samhradh",
+  "say": "SOW-ruh"
+ },
+ {
+  "id": 67,
+  "section": "Months & Seasons",
+  "ga": "fómhar",
+  "en": "autumn",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/autumn",
+  "audio": "https://www.teanglann.ie/en/fuaim/f%C3%B3mhar",
+  "say": "FOO-wuhr"
+ },
+ {
+  "id": 68,
+  "section": "Months & Seasons",
+  "ga": "geimhreadh",
+  "en": "winter",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/winter",
+  "audio": "https://www.teanglann.ie/en/fuaim/geimhreadh",
+  "say": "GEEV-ruh"
+ },
+ {
+  "id": 69,
+  "section": "Days & Time",
+  "ga": "inniu",
+  "en": "today",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/today",
+  "audio": "https://www.teanglann.ie/en/fuaim/inniu",
+  "say": "uh-NU"
+ },
+ {
+  "id": 70,
+  "section": "Days & Time",
+  "ga": "amárach",
+  "en": "tomorrow",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/tomorrow",
+  "audio": "https://www.teanglann.ie/en/fuaim/am%C3%A1rach",
+  "say": "uh-MAW-ruhkh"
+ },
+ {
+  "id": 71,
+  "section": "Days & Time",
+  "ga": "inné",
+  "en": "yesterday",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/yesterday",
+  "audio": "https://www.teanglann.ie/en/fuaim/inn%C3%A9",
+  "say": "uh-NAY"
+ },
+ {
+  "id": 72,
+  "section": "Numbers",
+  "ga": "a haon",
+  "en": "one",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/one",
+  "say": "uh heen"
+ },
+ {
+  "id": 73,
+  "section": "Numbers",
+  "ga": "a dó",
+  "en": "two",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/two",
+  "say": "uh doh"
+ },
+ {
+  "id": 74,
+  "section": "Numbers",
+  "ga": "a trí",
+  "en": "three",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/three",
+  "say": "uh chree"
+ },
+ {
+  "id": 75,
+  "section": "Numbers",
+  "ga": "a ceathair",
+  "en": "four",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/four",
+  "say": "uh KAH-huhr"
+ },
+ {
+  "id": 76,
+  "section": "Numbers",
+  "ga": "a cúig",
+  "en": "five",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/five",
+  "say": "uh koog"
+ },
+ {
+  "id": 77,
+  "section": "Numbers",
+  "ga": "a sé",
+  "en": "six",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/six",
+  "say": "uh shay"
+ },
+ {
+  "id": 78,
+  "section": "Numbers",
+  "ga": "a seacht",
+  "en": "seven",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/seven",
+  "say": "uh shakht"
+ },
+ {
+  "id": 79,
+  "section": "Numbers",
+  "ga": "a hocht",
+  "en": "eight",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/eight",
+  "say": "uh hokht"
+ },
+ {
+  "id": 80,
+  "section": "Numbers",
+  "ga": "a naoi",
+  "en": "nine",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/nine",
+  "say": "uh nee"
+ },
+ {
+  "id": 81,
+  "section": "Numbers",
+  "ga": "a deich",
+  "en": "ten",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/ten",
+  "say": "uh jeh"
+ },
+ {
+  "id": 82,
+  "section": "Numbers",
+  "ga": "fiche",
+  "en": "twenty",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/twenty",
+  "audio": "https://www.teanglann.ie/en/fuaim/fiche",
+  "say": "FIH-huh"
+ },
+ {
+  "id": 83,
+  "section": "Numbers",
+  "ga": "céad",
+  "en": "a hundred",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/hundred",
+  "audio": "https://www.teanglann.ie/en/fuaim/c%C3%A9ad",
+  "say": "kayd"
+ },
+ {
+  "id": 84,
+  "section": "Numbers",
+  "ga": "míle",
+  "en": "a thousand",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/thousand",
+  "audio": "https://www.teanglann.ie/en/fuaim/m%C3%ADle",
+  "say": "MEE-luh"
+ },
+ {
+  "id": 85,
+  "section": "Signs & Getting Around",
+  "ga": "An Lár",
+  "en": "City Centre",
+  "note": "Seen on Dublin bus signs. Lár means middle or centre.",
+  "src": "https://www.transportforireland.ie/wp-content/uploads/2025/01/Route-19.pdf",
+  "src2": "https://www.teanglann.ie/en/fgb/l%C3%A1r",
+  "say": "uhn lawr"
+ },
+ {
+  "id": 86,
+  "section": "Signs & Getting Around",
+  "ga": "lár na cathrach",
+  "en": "the city centre",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/city%20centre",
+  "say": "lawr nuh KAH-huh-ruhkh",
+  "sayNote": "Part of this uses Munster pronunciation (no Connacht source found)."
+ },
+ {
+  "id": 87,
+  "section": "Signs & Getting Around",
+  "ga": "Gardaí",
+  "en": "the police (in Ireland)",
+  "note": "Full name Garda Síochána na hÉireann, \"Guardians of the Peace of Ireland\". Emergency number: 999.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/police",
+  "src2": "https://www.garda.ie/en/crime-prevention/children-s-corner/garda-colouring-book-2019.pdf",
+  "audio": "https://www.teanglann.ie/en/fuaim/garda%C3%AD",
+  "say": "GAWR-dee"
+ },
+ {
+  "id": 88,
+  "section": "Signs & Getting Around",
+  "ga": "aerfort",
+  "en": "airport",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/airport",
+  "audio": "https://www.teanglann.ie/en/fuaim/aerfort",
+  "say": "AYR-fort"
+ },
+ {
+  "id": 89,
+  "section": "Signs & Getting Around",
+  "ga": "ospidéal",
+  "en": "hospital",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/hospital",
+  "audio": "https://www.teanglann.ie/en/fuaim/ospid%C3%A9al",
+  "say": "OS-puh-jayl"
+ },
+ {
+  "id": 90,
+  "section": "Signs & Getting Around",
+  "ga": "oifig an phoist",
+  "en": "the post office",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/post%20office"
+ },
+ {
+  "id": 91,
+  "section": "Signs & Getting Around",
+  "ga": "leabharlann",
+  "en": "library",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/library",
+  "audio": "https://www.teanglann.ie/en/fuaim/leabharlann",
+  "say": "LOWR-luhn"
+ },
+ {
+  "id": 92,
+  "section": "Signs & Getting Around",
+  "ga": "óstán",
+  "en": "hotel",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/hotel",
+  "audio": "https://www.teanglann.ie/en/fuaim/%C3%B3st%C3%A1n",
+  "say": "OHS-tawn"
+ },
+ {
+  "id": 93,
+  "section": "Signs & Getting Around",
+  "ga": "bialann",
+  "en": "restaurant",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/restaurant",
+  "audio": "https://www.teanglann.ie/en/fuaim/bialann",
+  "say": "BEE-uh-luhn"
+ },
+ {
+  "id": 94,
+  "section": "Signs & Getting Around",
+  "ga": "siopa",
+  "en": "shop",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/shop",
+  "audio": "https://www.teanglann.ie/en/fuaim/siopa",
+  "say": "SHU-puh"
+ },
+ {
+  "id": 95,
+  "section": "Signs & Getting Around",
+  "ga": "sráid",
+  "en": "street",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/street",
+  "audio": "https://www.teanglann.ie/en/fuaim/sr%C3%A1id",
+  "say": "srawj"
+ },
+ {
+  "id": 96,
+  "section": "Signs & Getting Around",
+  "ga": "bóthar",
+  "en": "road",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/road",
+  "audio": "https://www.teanglann.ie/en/fuaim/b%C3%B3thar",
+  "say": "BOH-huhr"
+ },
+ {
+  "id": 97,
+  "section": "Signs & Getting Around",
+  "ga": "Géill slí",
+  "en": "yield / give way",
+  "note": "Example: \"géill slí don trácht atá chugat\" = yield to oncoming traffic.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/yield",
+  "say": "gayl shlee",
+  "src2": "https://en.wikipedia.org/wiki/Irish_road_signs"
+ },
+ {
+  "id": 98,
+  "section": "Signs & Getting Around",
+  "ga": "bealach amach",
+  "en": "exit / way out",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/exit",
+  "say": "BAH-luhkh uh-MAKH"
+ },
+ {
+  "id": 99,
+  "section": "Signs & Getting Around",
+  "ga": "bealach isteach",
+  "en": "entrance / way in",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/entrance",
+  "say": "BAH-luhkh uhsh-CHAKH"
+ },
+ {
+  "id": 100,
+  "section": "Signs & Getting Around",
+  "ga": "dúnta",
+  "en": "closed",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/closed",
+  "audio": "https://www.teanglann.ie/en/fuaim/d%C3%BAnta",
+  "say": "DOON-tuh"
+ },
+ {
+  "id": 101,
+  "section": "Signs & Getting Around",
+  "ga": "oscailte",
+  "en": "open",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/open",
+  "audio": "https://www.teanglann.ie/en/fuaim/oscailte",
+  "say": "OS-kuhl-chuh"
+ },
+ {
+  "id": 102,
+  "section": "Signs & Getting Around",
+  "ga": "brúigh",
+  "en": "push",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/push",
+  "audio": "https://www.teanglann.ie/en/fuaim/br%C3%BAigh",
+  "say": "broo"
+ },
+ {
+  "id": 103,
+  "section": "Signs & Getting Around",
+  "ga": "tarraing",
+  "en": "pull",
+  "note": "\"Tarraing an doras chugat\" = pull the door toward you.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/pull",
+  "audio": "https://www.teanglann.ie/en/fuaim/tarraing",
+  "say": "TAH-ruhn"
+ },
+ {
+  "id": 104,
+  "section": "Signs & Getting Around",
+  "ga": "ticéad",
+  "en": "ticket",
+  "note": "ticéad fillte = return ticket.",
+  "src": "https://www.teanglann.ie/en/eid/ticket",
+  "audio": "https://www.teanglann.ie/en/fuaim/tic%C3%A9ad",
+  "say": "CHIH-kayd"
+ },
+ {
+  "id": 105,
+  "section": "Signs & Getting Around",
+  "ga": "traein",
+  "en": "train",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/train",
+  "audio": "https://www.teanglann.ie/en/fuaim/traein",
+  "say": "trayn"
+ },
+ {
+  "id": 106,
+  "section": "Signs & Getting Around",
+  "ga": "stáisiún",
+  "en": "station",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/station",
+  "audio": "https://www.teanglann.ie/en/fuaim/st%C3%A1isi%C3%BAn",
+  "say": "STAW-shoon"
+ },
+ {
+  "id": 107,
+  "section": "Signs & Getting Around",
+  "ga": "Fir",
+  "en": "men; Gentlemen (sign)",
+  "note": "Plural of fear (man). On toilet doors.",
+  "src": "https://www.teanglann.ie/en/fgb/fear",
+  "audio": "https://www.teanglann.ie/en/fuaim/fir",
+  "say": "fihr"
+ },
+ {
+  "id": 108,
+  "section": "Signs & Getting Around",
+  "ga": "Mná",
+  "en": "women",
+  "note": "Plural of bean (woman). On toilet doors with Fir.",
+  "src": "https://www.teanglann.ie/en/fgb/bean",
+  "audio": "https://www.teanglann.ie/en/fuaim/mn%C3%A1",
+  "say": "mraw"
+ },
+ {
+  "id": 109,
+  "section": "Food & Drink",
+  "ga": "arán",
+  "en": "bread",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/bread",
+  "audio": "https://www.teanglann.ie/en/fuaim/ar%C3%A1n",
+  "say": "uh-RAWN"
+ },
+ {
+  "id": 110,
+  "section": "Food & Drink",
+  "ga": "bainne",
+  "en": "milk",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/milk",
+  "audio": "https://www.teanglann.ie/en/fuaim/bainne",
+  "say": "BAH-nuh"
+ },
+ {
+  "id": 111,
+  "section": "Food & Drink",
+  "ga": "tae",
+  "en": "tea",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/tea",
+  "audio": "https://www.teanglann.ie/en/fuaim/tae",
+  "say": "tay"
+ },
+ {
+  "id": 112,
+  "section": "Food & Drink",
+  "ga": "cupán tae",
+  "en": "a cup of tea",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/tea",
+  "say": "KU-pawn tay"
+ },
+ {
+  "id": 113,
+  "section": "Food & Drink",
+  "ga": "caife",
+  "en": "coffee",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/coffee",
+  "audio": "https://www.teanglann.ie/en/fuaim/caife",
+  "say": "KAH-fuh"
+ },
+ {
+  "id": 114,
+  "section": "Food & Drink",
+  "ga": "im",
+  "en": "butter",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/butter",
+  "audio": "https://www.teanglann.ie/en/fuaim/im",
+  "say": "eem"
+ },
+ {
+  "id": 115,
+  "section": "Food & Drink",
+  "ga": "cáis",
+  "en": "cheese",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/cheese",
+  "audio": "https://www.teanglann.ie/en/fuaim/c%C3%A1is",
+  "say": "kawsh"
+ },
+ {
+  "id": 116,
+  "section": "Food & Drink",
+  "ga": "prátaí",
+  "en": "potatoes",
+  "note": "One potato: práta.",
+  "src": "https://www.teanglann.ie/en/eid/potato",
+  "audio": "https://www.teanglann.ie/en/fuaim/pr%C3%A1ta%C3%AD",
+  "say": "praw-TEE",
+  "sayNote": "Part of this uses Munster pronunciation (no Connacht source found)."
+ },
+ {
+  "id": 117,
+  "section": "Food & Drink",
+  "ga": "iasc",
+  "en": "fish",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/fish",
+  "audio": "https://www.teanglann.ie/en/fuaim/iasc",
+  "say": "ee-uhsk"
+ },
+ {
+  "id": 118,
+  "section": "Food & Drink",
+  "ga": "sicín",
+  "en": "chicken",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/chicken",
+  "audio": "https://www.teanglann.ie/en/fuaim/sic%C3%ADn",
+  "say": "SHIH-keen"
+ },
+ {
+  "id": 119,
+  "section": "Food & Drink",
+  "ga": "uibheacha",
+  "en": "eggs",
+  "note": "One egg: ubh.",
+  "src": "https://www.teanglann.ie/en/eid/egg",
+  "audio": "https://www.teanglann.ie/en/fuaim/uibheacha",
+  "say": "IH-vuh-khuh"
+ },
+ {
+  "id": 120,
+  "section": "Food & Drink",
+  "ga": "anraith",
+  "en": "soup",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/soup",
+  "audio": "https://www.teanglann.ie/en/fuaim/anraith",
+  "say": "AN-ruh"
+ },
+ {
+  "id": 121,
+  "section": "Food & Drink",
+  "ga": "bricfeasta",
+  "en": "breakfast",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/breakfast",
+  "audio": "https://www.teanglann.ie/en/fuaim/bricfeasta",
+  "say": "brek-FAWS-tuh",
+  "sayNote": "Part of this uses Munster pronunciation (no Connacht source found)."
+ },
+ {
+  "id": 122,
+  "section": "Food & Drink",
+  "ga": "lón",
+  "en": "lunch",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/luncheon",
+  "audio": "https://www.teanglann.ie/en/fuaim/l%C3%B3n",
+  "say": "lohn"
+ },
+ {
+  "id": 123,
+  "section": "Food & Drink",
+  "ga": "dinnéar",
+  "en": "dinner",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/dinner",
+  "audio": "https://www.teanglann.ie/en/fuaim/dinn%C3%A9ar",
+  "say": "JIH-nayr"
+ },
+ {
+  "id": 124,
+  "section": "Food & Drink",
+  "ga": "seacláid",
+  "en": "chocolate",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/chocolate",
+  "audio": "https://www.teanglann.ie/en/fuaim/seacl%C3%A1id",
+  "say": "SHAK-lawj"
+ },
+ {
+  "id": 125,
+  "section": "Weather",
+  "ga": "báisteach",
+  "en": "rain",
+  "note": "Also: fearthainn.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/rain",
+  "audio": "https://www.teanglann.ie/en/fuaim/b%C3%A1isteach",
+  "say": "BAWSH-chuhkh"
+ },
+ {
+  "id": 126,
+  "section": "Weather",
+  "ga": "fuar",
+  "en": "cold",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/cold",
+  "audio": "https://www.teanglann.ie/en/fuaim/fuar",
+  "say": "foo-uhr"
+ },
+ {
+  "id": 127,
+  "section": "Weather",
+  "ga": "Tá sé fuar",
+  "en": "it's cold",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/cold",
+  "say": "taw shay foo-uhr"
+ },
+ {
+  "id": 128,
+  "section": "Weather",
+  "ga": "gaofar",
+  "en": "windy",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/windy",
+  "audio": "https://www.teanglann.ie/en/fuaim/gaofar",
+  "say": "GEE-fuhr"
+ },
+ {
+  "id": 129,
+  "section": "Weather",
+  "ga": "aimsir",
+  "en": "weather",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/weather",
+  "audio": "https://www.teanglann.ie/en/fuaim/aimsir",
+  "say": "AM-shuhr"
+ },
+ {
+  "id": 130,
+  "section": "Weather",
+  "ga": "drochaimsir",
+  "en": "bad weather",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/weather",
+  "audio": "https://www.teanglann.ie/en/fuaim/drochaimsir"
+ },
+ {
+  "id": 131,
+  "section": "Weather",
+  "ga": "grian",
+  "en": "sun",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/sun",
+  "audio": "https://www.teanglann.ie/en/fuaim/grian",
+  "say": "gree-uhn"
+ },
+ {
+  "id": 132,
+  "section": "Weather",
+  "ga": "breá",
+  "en": "fine (weather)",
+  "note": "\"aimsir bhreá\" = fine weather.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/fine",
+  "audio": "https://www.teanglann.ie/en/fuaim/bre%C3%A1",
+  "say": "braw"
+ },
+ {
+  "id": 133,
+  "section": "Weather",
+  "ga": "sneachta",
+  "en": "snow",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/snow",
+  "audio": "https://www.teanglann.ie/en/fuaim/sneachta",
+  "say": "SHNAKH-tuh"
+ },
+ {
+  "id": 134,
+  "section": "People & Family",
+  "ga": "máthair",
+  "en": "mother",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/mother",
+  "audio": "https://www.teanglann.ie/en/fuaim/m%C3%A1thair",
+  "say": "MAW-huhr"
+ },
+ {
+  "id": 135,
+  "section": "People & Family",
+  "ga": "athair",
+  "en": "father",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/father",
+  "audio": "https://www.teanglann.ie/en/fuaim/athair",
+  "say": "AH-huhr"
+ },
+ {
+  "id": 136,
+  "section": "People & Family",
+  "ga": "deirfiúr",
+  "en": "sister",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/sister",
+  "audio": "https://www.teanglann.ie/en/fuaim/deirfi%C3%BAr",
+  "say": "jrowr"
+ },
+ {
+  "id": 137,
+  "section": "People & Family",
+  "ga": "deartháir",
+  "en": "brother",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/brother",
+  "audio": "https://www.teanglann.ie/en/fuaim/dearth%C3%A1ir",
+  "say": "JRIH-hawr"
+ },
+ {
+  "id": 138,
+  "section": "People & Family",
+  "ga": "seanmháthair",
+  "en": "grandmother",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/grandmother",
+  "audio": "https://www.teanglann.ie/en/fuaim/seanmh%C3%A1thair"
+ },
+ {
+  "id": 139,
+  "section": "People & Family",
+  "ga": "seanathair",
+  "en": "grandfather",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/grandfather",
+  "audio": "https://www.teanglann.ie/en/fuaim/seanathair",
+  "say": "SHAH-nah-huhr"
+ },
+ {
+  "id": 140,
+  "section": "People & Family",
+  "ga": "cara",
+  "en": "friend",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/friend",
+  "audio": "https://www.teanglann.ie/en/fuaim/cara",
+  "say": "KAH-ruh"
+ },
+ {
+  "id": 141,
+  "section": "People & Family",
+  "ga": "múinteoir",
+  "en": "teacher",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/teacher",
+  "audio": "https://www.teanglann.ie/en/fuaim/m%C3%BAinteoir",
+  "say": "MOON-chohr"
+ },
+ {
+  "id": 142,
+  "section": "People & Family",
+  "ga": "dalta",
+  "en": "pupil / student",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/student",
+  "audio": "https://www.teanglann.ie/en/fuaim/dalta",
+  "say": "DAL-tuh"
+ },
+ {
+  "id": 143,
+  "section": "People & Family",
+  "ga": "teaghlach",
+  "en": "family",
+  "note": "Also: clann.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/family",
+  "audio": "https://www.teanglann.ie/en/fuaim/teaghlach",
+  "say": "CHEYE-luhkh",
+  "sayNote": "Part of this uses Munster pronunciation (no Connacht source found)."
+ },
+ {
+  "id": 144,
+  "section": "People & Family",
+  "ga": "cailín",
+  "en": "girl",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/girl",
+  "audio": "https://www.teanglann.ie/en/fuaim/cail%C3%ADn",
+  "say": "KAH-leen"
+ },
+ {
+  "id": 145,
+  "section": "People & Family",
+  "ga": "buachaill",
+  "en": "boy",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/boy",
+  "audio": "https://www.teanglann.ie/en/fuaim/buachaill",
+  "say": "BOO-uh-khuhl"
+ },
+ {
+  "id": 146,
+  "section": "Places",
+  "ga": "Éire",
+  "en": "Ireland",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/Ireland",
+  "audio": "https://www.teanglann.ie/en/fuaim/%C3%A9ire",
+  "say": "AY-ruh"
+ },
+ {
+  "id": 147,
+  "section": "Language & Identity",
+  "ga": "Gaeilge",
+  "en": "Irish (language)",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/Irish",
+  "audio": "https://www.teanglann.ie/en/fuaim/gaeilge",
+  "say": "GAYL-gih"
+ },
+ {
+  "id": 148,
+  "section": "Language & Identity",
+  "ga": "Éireannach",
+  "en": "Irish person",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/Irishman",
+  "audio": "https://www.teanglann.ie/en/fuaim/%C3%A9ireannach",
+  "say": "AY-ruh-nuhkh"
+ },
+ {
+  "id": 149,
+  "section": "Places",
+  "ga": "Baile Átha Cliath",
+  "en": "Dublin",
+  "note": "Means \"town of the hurdled ford\".",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Dublin",
+  "src2": "https://www.transportforireland.ie/news/a-little-irish-a-lot-of-history-explore-the-places-tfi-connects/",
+  "say": "blah-KLEE"
+ },
+ {
+  "id": 150,
+  "section": "Places",
+  "ga": "Corcaigh",
+  "en": "Cork",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Cork",
+  "audio": "https://www.teanglann.ie/en/fuaim/corcaigh",
+  "say": "KOR-kuh"
+ },
+ {
+  "id": 151,
+  "section": "Places",
+  "ga": "Gaillimh",
+  "en": "Galway",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Galway",
+  "audio": "https://www.teanglann.ie/en/fuaim/gaillimh",
+  "say": "GAH-luh"
+ },
+ {
+  "id": 152,
+  "section": "Places",
+  "ga": "Ciarraí",
+  "en": "Kerry",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Kerry",
+  "audio": "https://www.teanglann.ie/en/fuaim/ciarra%C3%AD",
+  "say": "KEE-uh-ree"
+ },
+ {
+  "id": 153,
+  "section": "Places",
+  "ga": "Cill Airne",
+  "en": "Killarney",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/Killarney",
+  "say": "keel AWR-nuh",
+  "sayNote": "Part of this uses Munster pronunciation (no Connacht source found)."
+ },
+ {
+  "id": 154,
+  "section": "Places",
+  "ga": "Luimneach",
+  "en": "Limerick",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Limerick",
+  "audio": "https://www.teanglann.ie/en/fuaim/luimneach",
+  "say": "LIH-muh-nuhkh"
+ },
+ {
+  "id": 155,
+  "section": "Places",
+  "ga": "Contae an Chláir",
+  "en": "County Clare",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Clare"
+ },
+ {
+  "id": 156,
+  "section": "Places",
+  "ga": "Aillte an Mhothair",
+  "en": "the Cliffs of Moher",
+  "note": "\"The cliffs of An Mothar\"; An Mothar means \"the ruin\".",
+  "src": "https://www.logainm.ie/en/104069"
+ },
+ {
+  "id": 157,
+  "section": "Places",
+  "ga": "Conamara",
+  "en": "Connemara",
+  "note": "From Conmhaicne Mara, \"the Conmhaicne (a tribe) of the sea\".",
+  "src": "https://www.logainm.ie/en/67096",
+  "audio": "https://www.teanglann.ie/en/fuaim/conamara",
+  "say": "koh-nuh-MAH-ruh"
+ },
+ {
+  "id": 158,
+  "section": "Places",
+  "ga": "Oileáin Árann",
+  "en": "the Aran Islands",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Aran%20Islands"
+ },
+ {
+  "id": 159,
+  "section": "Places",
+  "ga": "an Life",
+  "en": "the Liffey",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Liffey"
+ },
+ {
+  "id": 160,
+  "section": "Places",
+  "ga": "an tSionainn",
+  "en": "the Shannon",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Shannon"
+ },
+ {
+  "id": 161,
+  "section": "Places",
+  "ga": "Cúige Connacht",
+  "en": "Connacht",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/Connacht",
+  "say": "KOO-guh KOH-nuhkht"
+ },
+ {
+  "id": 162,
+  "section": "Places",
+  "ga": "Cúige Mumhan",
+  "en": "Munster",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Munster",
+  "say": "KOO-guh moon"
+ },
+ {
+  "id": 163,
+  "section": "Places",
+  "ga": "Cúige Laighean",
+  "en": "Leinster",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Leinster",
+  "say": "KOO-guh LEYE-uhn",
+  "sayNote": "Part of this uses Ulster pronunciation (no Connacht source found)."
+ },
+ {
+  "id": 164,
+  "section": "Places",
+  "ga": "Cúige Uladh",
+  "en": "Ulster",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/Ulster",
+  "say": "KOO-guh OH-luh"
+ },
+ {
+  "id": 165,
+  "section": "Places",
+  "ga": "Meiriceá",
+  "en": "America",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/America",
+  "audio": "https://www.teanglann.ie/en/fuaim/meirice%C3%A1",
+  "say": "MEH-rih-kaw"
+ },
+ {
+  "id": 166,
+  "section": "Language & Identity",
+  "ga": "Gaeltacht",
+  "en": "an Irish-speaking area",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/fgb/gaeltacht",
+  "audio": "https://www.teanglann.ie/en/fuaim/gaeltacht",
+  "say": "GAYL-tuhkht"
+ },
+ {
+  "id": 167,
+  "section": "Music & Dance",
+  "ga": "ceol",
+  "en": "music",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/music",
+  "audio": "https://www.teanglann.ie/en/fuaim/ceol",
+  "say": "kohl"
+ },
+ {
+  "id": 168,
+  "section": "Music & Dance",
+  "ga": "céilí",
+  "en": "a social evening; Irish dancing session",
+  "note": "Can also mean a friendly visit.",
+  "src": "https://www.teanglann.ie/en/fgb/c%C3%A9il%C3%AD",
+  "audio": "https://www.teanglann.ie/en/fuaim/c%C3%A9il%C3%AD",
+  "say": "KAY-lee"
+ },
+ {
+  "id": 169,
+  "section": "Music & Dance",
+  "ga": "bodhrán",
+  "en": "Irish frame drum",
+  "note": "A single-headed frame drum.",
+  "src": "https://museum.ie/en-IE/Collections-Research/Collection/Documentation-Discoveries/Artefact/Bodhran/44185e00-370d-4940-88ad-77c84f4b339a",
+  "src2": "https://www.teanglann.ie/en/fgb/bodhr%C3%A1n",
+  "audio": "https://www.teanglann.ie/en/fuaim/bodhr%C3%A1n",
+  "say": "BOW-rawn"
+ },
+ {
+  "id": 170,
+  "section": "Music & Dance",
+  "ga": "seisiún",
+  "en": "a (music) session",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/session",
+  "audio": "https://www.teanglann.ie/en/fuaim/seisi%C3%BAn",
+  "say": "SHEH-shoon"
+ },
+ {
+  "id": 171,
+  "section": "Music & Dance",
+  "ga": "píb uilleann",
+  "en": "uilleann pipes",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/uilleann%20pipes",
+  "say": "peeb IH-luhn"
+ },
+ {
+  "id": 172,
+  "section": "Music & Dance",
+  "ga": "feadóg stáin",
+  "en": "tin whistle",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/tin%20whistle"
+ },
+ {
+  "id": 173,
+  "section": "Music & Dance",
+  "ga": "cláirseach",
+  "en": "harp",
+  "note": "also cruit",
+  "src": "https://www.focloir.ie/en/dictionary/ei/harp",
+  "audio": "https://www.teanglann.ie/en/fuaim/cl%C3%A1irseach",
+  "say": "KLAWR-shuhkh"
+ },
+ {
+  "id": 174,
+  "section": "Music & Dance",
+  "ga": "sean-nós",
+  "en": "old custom; traditional style",
+  "note": "\"Amhránaíocht ar an sean-nós\" = traditional singing.",
+  "src": "https://www.teanglann.ie/en/fgb/sean-n%C3%B3s",
+  "audio": "https://www.teanglann.ie/en/fuaim/sean-n%C3%B3s",
+  "say": "shan-NOHS"
+ },
+ {
+  "id": 175,
+  "section": "Music & Dance",
+  "ga": "fidil",
+  "en": "fiddle / violin",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/fiddle",
+  "audio": "https://www.teanglann.ie/en/fuaim/fidil"
+ },
+ {
+  "id": 176,
+  "section": "Music & Dance",
+  "ga": "rince",
+  "en": "dance",
+  "note": "Also: damhsa.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/dance",
+  "audio": "https://www.teanglann.ie/en/fuaim/rince",
+  "say": "RIN-kih"
+ },
+ {
+  "id": 177,
+  "section": "Sport",
+  "ga": "iománaíocht",
+  "en": "hurling",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/hurling",
+  "audio": "https://www.teanglann.ie/en/fuaim/iom%C3%A1na%C3%ADocht",
+  "say": "uh-MAW-nee-uhkht"
+ },
+ {
+  "id": 178,
+  "section": "Sport",
+  "ga": "sliotar",
+  "en": "hurling ball",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/hurling",
+  "audio": "https://www.teanglann.ie/en/fuaim/sliotar"
+ },
+ {
+  "id": 179,
+  "section": "Sport",
+  "ga": "camán",
+  "en": "hurley (stick)",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/hurley",
+  "audio": "https://www.teanglann.ie/en/fuaim/cam%C3%A1n",
+  "say": "kuh-MAWN",
+  "sayNote": "Uses Munster pronunciation (no Connacht source found)."
+ },
+ {
+  "id": 180,
+  "section": "Sport",
+  "ga": "camógaíocht",
+  "en": "camogie",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/camogie",
+  "audio": "https://www.teanglann.ie/en/fuaim/cam%C3%B3ga%C3%ADocht"
+ },
+ {
+  "id": 181,
+  "section": "Sport",
+  "ga": "peil Ghaelach",
+  "en": "Gaelic football",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Gaelic%20football",
+  "say": "pel GHAY-luhkh"
+ },
+ {
+  "id": 182,
+  "section": "Sport",
+  "ga": "CLG",
+  "en": "the GAA (Gaelic Athletic Association)",
+  "note": "Founded 1 November 1884 in Thurles, Co. Tipperary. Promotes hurling, football, handball and rounders.",
+  "src": "https://www.gaa.ie/the-gaa/about-the-gaa/"
+ },
+ {
+  "id": 183,
+  "section": "Government",
+  "ga": "Taoiseach",
+  "en": "Prime Minister (of Ireland)",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/Taoiseach",
+  "audio": "https://www.teanglann.ie/en/fuaim/taoiseach",
+  "say": "TEE-shuhkh"
+ },
+ {
+  "id": 184,
+  "section": "Government",
+  "ga": "Tánaiste",
+  "en": "Deputy Prime Minister",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/fgb/t%C3%A1naiste",
+  "audio": "https://www.teanglann.ie/en/fuaim/t%C3%A1naiste",
+  "say": "TAW-nuhsh-chuh"
+ },
+ {
+  "id": 185,
+  "section": "Government",
+  "ga": "Uachtarán na hÉireann",
+  "en": "the President of Ireland",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/president",
+  "say": "OO-uhkh-tuh-rawn nuh HAY-ruhn"
+ },
+ {
+  "id": 186,
+  "section": "Government",
+  "ga": "Dáil Éireann",
+  "en": "the Dáil (lower house of the Irish parliament)",
+  "note": "Dáil = legislative assembly. The full parliament (the Oireachtas) is the President, the Dáil and the Seanad.",
+  "src": "https://www.teanglann.ie/en/fgb/d%C3%A1il",
+  "say": "dawl AY-ruhn",
+  "src2": "https://www.oireachtas.ie/en/visit-and-learn/how-parliament-works/role-of-the-oireachtas"
+ },
+ {
+  "id": 187,
+  "section": "Festivals & Folklore",
+  "ga": "féile",
+  "en": "festival, feast day",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/fgb/f%C3%A9ile",
+  "say": "FAY-luh"
+ },
+ {
+  "id": 188,
+  "section": "Festivals & Folklore",
+  "ga": "Lá Fhéile Pádraig",
+  "en": "St Patrick's Day",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/fgb/f%C3%A9ile",
+  "say": "law AY-luh PAW-rig"
+ },
+ {
+  "id": 189,
+  "section": "Festivals & Folklore",
+  "ga": "Lá Fhéile Bríde",
+  "en": "St Brigid's Day",
+  "note": "1 February marks the start of spring in Ireland. It became a public holiday in 2023, the first named after a woman. In 2027 the holiday is Monday 1 February, ten days before your trip.",
+  "src": "https://www.teanglann.ie/en/fgb/f%C3%A9ile",
+  "src2": "https://www.gov.ie/en/press-release/3430b-inaugural-saint-brigids-day-bank-holiday-cultural-programme-launched-to-celebrate-women-in-ireland"
+ },
+ {
+  "id": 190,
+  "section": "Festivals & Folklore",
+  "ga": "Oíche Shamhna",
+  "en": "Halloween",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/Halloween"
+ },
+ {
+  "id": 191,
+  "section": "Festivals & Folklore",
+  "ga": "seanchaí",
+  "en": "traditional storyteller",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/fgb/seancha%C3%AD"
+ },
+ {
+  "id": 192,
+  "section": "Festivals & Folklore",
+  "ga": "craic",
+  "en": "fun",
+  "note": "also spraoi, spórt",
+  "src": "https://www.focloir.ie/en/dictionary/ei/fun",
+  "say": "krak"
+ },
+ {
+  "id": 193,
+  "section": "Festivals & Folklore",
+  "ga": "púca",
+  "en": "pooka, hobgoblin",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/fgb/p%C3%BAca",
+  "say": "POO-kuh"
+ },
+ {
+  "id": 194,
+  "section": "Festivals & Folklore",
+  "ga": "Tír na nÓg",
+  "en": "the Land of Eternal Youth",
+  "note": "In legend, Oisín went there with Niamh, where no one grew old.",
+  "src": "https://www.tcd.ie/library/exhibitions/wild-waves/irish_myths.php",
+  "src2": "https://askaboutireland.ie/reading-room/life-society/irish-language-legends/myths-and-legends-of-sout",
+  "say": "cheer nuh nohg"
+ },
+ {
+  "id": 195,
+  "section": "Festivals & Folklore",
+  "ga": "Fionn mac Cumhaill",
+  "en": "Finn McCool",
+  "note": "Legendary hunter and warrior, leader of the Fianna.",
+  "src": "https://www.nala.ie/wp-content/uploads/2024/03/Thats-Interesting-edition-104-March-2024.pdf"
+ },
+ {
+  "id": 196,
+  "section": "Festivals & Folklore",
+  "ga": "na Fianna",
+  "en": "the Fianna (a legendary band of warriors)",
+  "note": "Led by Fionn mac Cumhaill.",
+  "src": "https://www.nala.ie/wp-content/uploads/2024/03/Thats-Interesting-edition-104-March-2024.pdf"
+ },
+ {
+  "id": 197,
+  "section": "Festivals & Folklore",
+  "ga": "Oisín",
+  "en": "Oisín (legendary hero)",
+  "note": "Son of Fionn mac Cumhaill; went to Tír na nÓg.",
+  "src": "https://askaboutireland.ie/reading-room/life-society/irish-language-legends/myths-and-legends-of-sout",
+  "audio": "https://www.teanglann.ie/en/fuaim/ois%C3%ADn",
+  "say": "OH-sheen"
+ },
+ {
+  "id": 198,
+  "section": "Festivals & Folklore",
+  "ga": "Clann Lir",
+  "en": "the Children of Lir",
+  "note": "Legend of children turned into swans. A statue is at the Garden of Remembrance, Dublin.",
+  "src": "https://www.nala.ie/wp-content/uploads/2024/03/Thats-Interesting-edition-104-March-2024.pdf",
+  "src2": "https://www.teanglann.ie/en/fgb/lir"
+ },
+ {
+  "id": 199,
+  "section": "Festivals & Folklore",
+  "ga": "Cú Chulainn",
+  "en": "Cú Chulainn (legendary hero)",
+  "note": "Hero of the Ulster Cycle of stories.",
+  "src": "https://www.ebsco.com/research-starters/religion-and-philosophy/irish-mythology",
+  "say": "koo-KHU-luhn",
+  "sayNote": "Part of this uses Ulster pronunciation (no Connacht source found)."
+ },
+ {
+  "id": 200,
+  "section": "Irish Words in English",
+  "ga": "clann",
+  "en": "family, offspring",
+  "note": "English \"clan\" comes from Gaelic \"clann\".",
+  "src": "https://www.etymonline.com/word/clan",
+  "audio": "https://www.teanglann.ie/en/fuaim/clann",
+  "say": "klawn"
+ },
+ {
+  "id": 201,
+  "section": "Conversation",
+  "ga": "go hiontach",
+  "en": "great!",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/great",
+  "say": "guh HEEN-tuhkh"
+ },
+ {
+  "id": 202,
+  "section": "Conversation",
+  "ga": "ar fheabhas",
+  "en": "excellent / great!",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/great",
+  "say": "er ows"
+ },
+ {
+  "id": 203,
+  "section": "Conversation",
+  "ga": "Go maith!",
+  "en": "Good!",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/good",
+  "say": "guh mah"
+ },
+ {
+  "id": 204,
+  "section": "Conversation",
+  "ga": "Cé mhéad atá air?",
+  "en": "how much is it? / how much does it cost?",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/much",
+  "say": "kay vayd uh-TAW er"
+ },
+ {
+  "id": 205,
+  "section": "Conversation",
+  "ga": "Is maith liom é",
+  "en": "I like it (or him)",
+  "note": "é can mean \"it\" or \"him\".",
+  "src": "https://www.teanglann.ie/en/eid/like",
+  "say": "is mah lum ay"
+ },
+ {
+  "id": 206,
+  "section": "Conversation",
+  "ga": "Ní maith liom",
+  "en": "I don't like",
+  "note": "",
+  "src": "https://www.teanglann.ie/en/eid/like",
+  "say": "nee mah lum"
+ },
+ {
+  "id": 207,
+  "section": "Conversation",
+  "ga": "Tá sí ag foghlaim Gaeilge",
+  "en": "she's learning Irish",
+  "note": "",
+  "src": "https://www.focloir.ie/en/dictionary/ei/learn",
+  "say": "taw shee uh FOH-luhm GAYL-gih"
+ },
+ {
+  "id": 208,
+  "section": "Conversation",
+  "ga": "cúpla focal",
+  "en": "a few words",
+  "note": "focal = word.",
+  "src": "https://www.focloir.ie/en/dictionary/ei/word",
+  "say": "KOOP-luh FOH-kuhl"
+ },
+ {
+  "id": 210,
+  "section": "Conversation",
+  "ga": "Sea",
+  "en": "yes (to some questions)",
+  "note": "Irish has no single word for yes or no. Usually you answer by repeating the verb.",
+  "src": "https://www.teanglann.ie/en/eid/yes",
+  "say": "shah"
+ }
+]

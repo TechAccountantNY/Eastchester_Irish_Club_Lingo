@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Irish Club Game Show</title>
+<meta name="theme-color" content="#0a3d25">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--stage:#0a3d25;--stage2:#0f5a37;--tile:#13734a;--gold:#f2c14e;--ink:#fff;--mute:#bfd8c9;--ok:#3ccf7f;--bad:#ff6b5e;--card:#0d4b2e}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;min-height:100%;background:radial-gradient(1200px 700px at 30% 0%,#1a7a4c,var(--stage));color:var(--ink);font:18px/1.45 "Source Sans 3",system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+.ga{font-family:Literata,Georgia,serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:1400px;margin:0 auto;padding:22px clamp(14px,3vw,36px) 150px}
+.top{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+.top .brand{display:flex;align-items:center;gap:12px}
+.top img{width:52px;height:52px;border-radius:12px}
+.top h1{font:800 clamp(24px,3vw,36px)/1.05 Literata,serif;margin:0}
+.top p{margin:0;color:var(--mute)}
+.btn{border:0;border-radius:12px;padding:12px 20px;font-weight:700;background:var(--gold);color:#2b1f00;min-height:48px}
+.btn.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.btn:focus-visible,input:focus,select:focus{outline:3px solid #fff;outline-offset:2px}
+.panel{background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px;margin-top:22px}
+.panel h2{font:800 26px Literata,serif;margin:0 0 12px;color:var(--gold)}
+.teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.teams input,.cats select{width:100%;padding:11px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.25)}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.cats select option{color:#000}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+/* board */
+.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:22px}
+.cat{background:var(--card);border-radius:12px;padding:12px 8px;text-align:center;font:800 clamp(15px,1.6vw,22px)/1.15 Literata,serif;min-height:78px;display:flex;align-items:center;justify-content:center;color:var(--gold)}
+.tile{background:linear-gradient(180deg,var(--tile),#0e5e3b);border:0;border-radius:12px;font:800 clamp(26px,3.4vw,48px) Literata,serif;color:var(--gold);min-height:clamp(70px,10vh,110px);box-shadow:0 4px 0 #07301d}
+.tile:hover{filter:brightness(1.12)}
+.tile[disabled]{background:rgba(0,0,0,.2);color:transparent;box-shadow:none;cursor:default}
+/* scoreboard */
+.scores{position:fixed;left:0;right:0;bottom:0;background:rgba(5,30,18,.95);border-top:2px solid var(--gold);display:flex;gap:10px;padding:10px clamp(10px,2vw,30px);overflow-x:auto;z-index:4}
+.team{flex:1 0 170px;background:rgba(255,255,255,.06);border-radius:12px;padding:8px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.team .nm{font-weight:700;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.team .sc{font:800 30px Literata,serif;color:var(--gold)}
+.team .adj{display:flex;flex-direction:column;gap:2px}
+.team .adj button{border:0;background:rgba(255,255,255,.12);border-radius:6px;width:34px;height:24px;font-size:15px;line-height:1}
+/* question overlay */
+.ov{position:fixed;inset:0;background:rgba(3,22,13,.985);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;z-index:10;padding:24px}
+.ov[hidden]{display:none}
+.qbox{width:min(1100px,100%);text-align:center}
+.qbox .k{color:var(--gold);font-weight:700;font-size:20px;letter-spacing:.5px}
+.qbox .q{font:800 clamp(38px,6vw,84px)/1.1 Literata,serif;margin:14px 0 6px}
+.qbox .q.en{font-family:"Source Sans 3",sans-serif;font-weight:700}
+.qbox .say{font-size:clamp(20px,2.4vw,30px);color:#ffe2a0;min-height:1.4em}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 10px}
+.opt{background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.18);border-radius:14px;padding:16px 18px;text-align:left;font-size:clamp(20px,2.2vw,30px);display:flex;gap:14px;align-items:center}
+.opt b{background:var(--gold);color:#2b1f00;border-radius:8px;min-width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;font-size:20px}
+.opt.right{border-color:var(--ok);background:rgba(60,207,127,.2)}
+.opt.dim{opacity:.35}
+.verdict{font:800 clamp(40px,6vw,80px) Literata,serif;margin:10px 0}
+.verdict.t{color:var(--ok)}.verdict.f{color:var(--bad)}
+.ans{font-size:clamp(20px,2.2vw,28px);margin:8px 0 18px;color:#e9f5ee}
+.award{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.award button{min-width:140px}
+.hint{color:var(--mute);font-size:15px;margin-top:14px}
+.wager{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;text-align:left;margin:18px 0}
+.wager label{display:flex;flex-direction:column;gap:4px;font-weight:700}
+.wager input{padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.3);font-size:20px}
+.mark{display:flex;gap:6px;margin-top:6px}
+.mark button{flex:1;border:0;border-radius:8px;padding:8px;font-weight:700;background:rgba(255,255,255,.12)}
+.mark button[aria-pressed=true].y{background:var(--ok);color:#012}
+.mark button[aria-pressed=true].n{background:var(--bad);color:#200}
+.win{font:800 clamp(44px,7vw,96px) Literata,serif;color:var(--gold)}
+@media (max-width:760px){.board{grid-template-columns:repeat(5,minmax(60px,1fr));overflow-x:auto}.opts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand"><img src="icons/icon-192.png" alt=""><div><h1>Irish Club Game Show</h1><p>Eastchester Irish Club · <span class="ga">Gaeilge</span> challenge</p></div></div>
+    <div class="row" id="topBtns" style="margin:0"></div>
+  </div>
+  <div id="stage"></div>
+</div>
+<div class="scores" id="scores" hidden></div>
+<div class="ov" id="ov" hidden><div class="qbox" id="qbox" role="dialog" aria-modal="true"></div></div>
+
+<script src="words.js"></script>
+<script>
+{
+const ORDER=['Greetings & Courtesy','Conversation','Numbers','Days & Time','Months & Seasons','Signs & Getting Around','Food & Drink','Weather','People & Family','Places','Language & Identity','Music & Dance','Sport','Government','Festivals & Folklore','Irish Words in English'];
+const DEFAULT_CATS=['Greetings & Courtesy','Signs & Getting Around','Food & Drink','Places','Festivals & Folklore'];
+const VALUES=[100,200,300,400,500];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const core=s=>norm(s).replace(/\(.*?\)/g,'').replace(/[^a-z0-9 ]/g,'').trim();
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const usable=WORDS.filter(e=>!e.ga.includes('___'));
+const sameMeaning=(a,b)=>{const x=core(a.en),y=core(b.en);return x===y||x.includes(y)||y.includes(x)||norm(a.ga)===norm(b.ga)};
+
+let G={teams:[],used:new Set(),cats:DEFAULT_CATS.slice(),board:{},done:{}};
+
+function distractors(e,n){
+  const ok=x=>x!==e&&!sameMeaning(x,e)&&!x.ga.includes('___');
+  const pool=[...shuffle(usable.filter(x=>ok(x)&&x.section===e.section)),...shuffle(usable.filter(x=>ok(x)&&x.section!==e.section))];
+  const out=[];for(const x of pool){if(out.length===n)break;if(!out.some(o=>sameMeaning(o,x)))out.push(x)}return out;
+}
+function pick(section){
+  const c=shuffle(usable.filter(e=>e.section===section&&!G.used.has(e.id)));
+  const e=c[0]||shuffle(usable.filter(x=>x.section===section))[0];G.used.add(e.id);return e;
+}
+
+/* ---------- setup ---------- */
+function setup(){
+  $('#scores').hidden=true;$('#topBtns').innerHTML='';
+  const names=G.teams.length?G.teams.map(t=>t.name):['Team 1','Team 2','Team 3'];
+  $('#stage').innerHTML=`<div class="panel"><h2>Teams</h2><div class="teams" id="tl">${names.map(teamInput).join('')}</div>
+   <div class="row"><button class="btn ghost" id="addT" type="button">+ Add team</button><button class="btn ghost" id="remT" type="button">− Remove team</button></div></div>
+   <div class="panel"><h2>Board categories</h2><div class="cats">${G.cats.map((c,i)=>`<select aria-label="Category ${i+1}" data-i="${i}">${ORDER.map(s=>`<option ${s===c?'selected':''}>${esc(s)}</option>`).join('')}</select>`).join('')}</div>
+   <p class="hint">100–200 point questions show Irish and ask for the English. 300–500 show English and ask for the Irish.</p></div>
+   <div class="row"><button class="btn" id="go" type="button">Start the game ›</button></div>
+   <p class="hint">Host tips: click a tile to open a question. Press <b>Space</b> to reveal the answer, then click the team that got it. Use the ＋/− buttons on the scoreboard to fix any score.</p>`;
+  const tl=$('#tl');
+  $('#addT').onclick=()=>{if(tl.children.length<6)tl.insertAdjacentHTML('beforeend',teamInput('Team '+(tl.children.length+1)))};
+  $('#remT').onclick=()=>{if(tl.children.length>2)tl.lastElementChild.remove()};
+  $('#go').onclick=()=>{
+    G.teams=[...tl.querySelectorAll('input')].map((i,k)=>({name:i.value.trim()||'Team '+(k+1),score:0}));
+    G.cats=[...document.querySelectorAll('.cats select')].map(s=>s.value);
+    G.done={};G.used=new Set();board();
+  };
+}
+const teamInput=n=>`<input type="text" maxlength="24" value="${esc(n)}" aria-label="Team name">`;
+
+/* ---------- scoreboard ---------- */
+function drawScores(){
+  const s=$('#scores');s.hidden=false;
+  s.innerHTML=G.teams.map((t,i)=>`<div class="team"><span class="nm">${esc(t.name)}</span><span class="sc">${t.score}</span><span class="adj"><button type="button" data-i="${i}" data-d="100" aria-label="Add 100 to ${esc(t.name)}">＋</button><button type="button" data-i="${i}" data-d="-100" aria-label="Subtract 100 from ${esc(t.name)}">−</button></span></div>`).join('');
+}
+$('#scores').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;G.teams[+b.dataset.i].score+=+b.dataset.d;drawScores()});
+
+/* ---------- board ---------- */
+function board(){
+  drawScores();
+  $('#topBtns').innerHTML=`<button class="btn ghost" id="rf" type="button">Real or Fake round</button><button class="btn" id="fin" type="button">Final round</button><button class="btn ghost" id="setup" type="button">Setup</button>`;
+  $('#rf').onclick=realFake;$('#fin').onclick=finalRound;$('#setup').onclick=ev=>{const b=ev.currentTarget;if(b.dataset.armed){setup();return}b.dataset.armed=1;b.textContent='Click again to reset';setTimeout(()=>{if(b.isConnected){delete b.dataset.armed;b.textContent='Setup'}},3000)};
+  $('#stage').innerHTML=`<div class="board">${G.cats.map(c=>`<div class="cat">${esc(c)}</div>`).join('')}${VALUES.map(v=>G.cats.map((c,ci)=>{const k=ci+':'+v;return `<button class="tile" type="button" data-k="${k}" ${G.done[k]?'disabled aria-label="used"':''}>${v}</button>`}).join('')).join('')}</div>`;
+  document.querySelectorAll('.tile').forEach(b=>b.onclick=()=>{const [ci,v]=b.dataset.k.split(':');question(G.cats[ci],+v,b.dataset.k)});
+}
+
+/* ---------- board question ---------- */
+function question(cat,val,key){
+  const e=pick(cat),dir=val<=200?'ga':'en';
+  const opts=shuffle([e,...distractors(e,3)]);
+  const L='ABCD';
+  let revealed=false;
+  const draw=()=>{
+    $('#qbox').innerHTML=`<div class="k">${esc(cat)} · ${val}</div>
+    ${dir==='ga'?`<div class="q ga" lang="ga">${esc(e.ga)}</div><div class="say">${e.say?esc('say: '+e.say):''}</div><div class="hint">What does it mean?</div>`
+               :`<div class="q en">${esc(e.en)}</div><div class="say"></div><div class="hint">How do you say it in Irish?</div>`}
+    <div class="opts">${opts.map((o,i)=>`<div class="opt ${revealed?(o===e?'right':'dim'):''}"><b>${L[i]}</b><span ${dir==='en'?'class="ga" lang="ga"':''}>${esc(dir==='ga'?o.en:o.ga)}</span></div>`).join('')}</div>
+    ${revealed?`<div class="ans"><span class="ga" lang="ga">${esc(e.ga)}</span>${e.say?` (${esc(e.say)})`:''} = ${esc(e.en)}</div>
+      <div class="award">${G.teams.map((t,i)=>`<button class="btn" type="button" data-a="${i}">+${val} ${esc(t.name)}</button>`).join('')}<button class="btn ghost" type="button" data-a="none">No one</button></div>
+      <p class="hint">Wrong buzz? Use − on the scoreboard.</p>`
+    :`<div class="award"><button class="btn" type="button" id="rev">Reveal answer (Space)</button></div>`}`;
+    if(!revealed)$('#rev').onclick=()=>{revealed=true;draw()};
+    else $('#qbox').querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{if(b.dataset.a!=='none'){G.teams[+b.dataset.a].score+=val}G.done[key]=1;close();board()});
+  };
+  open(()=>{if(!revealed){revealed=true;draw()}});draw();
+}
+let spaceFn=null;
+function open(fn){spaceFn=fn;$('#ov').hidden=false}
+function close(){spaceFn=null;$('#ov').hidden=true}
+document.addEventListener('keydown',ev=>{if($('#ov').hidden)return;if(ev.code==='Space'&&spaceFn&&ev.target.tagName!=='INPUT'){ev.preventDefault();spaceFn()}});
+
+/* ---------- Real or Fake ---------- */
+function realFake(){
+  let n=0;const total=10;
+  const next=()=>{
+    if(n>=total){close();board();return}
+    n++;
+    const cats=G.cats;const e=pick(cats[Math.floor(Math.random()*cats.length)]);
+    const real=Math.random()<.5;
+    const shown=real?e:distractors(e,1)[0];
+    let revealed=false;
+    const draw=()=>{
+      $('#qbox').innerHTML=`<div class="k">Real or Fake? · ${n} of ${total} · 100 points</div>
+      <div class="q ga" lang="ga">${esc(e.ga)}</div><div class="say">${e.say?esc('say: '+e.say):''}</div>
+      <div class="hint">Does it mean…</div><div class="q en" style="font-size:clamp(30px,4.5vw,60px)">“${esc(shown.en)}”?</div>
+      ${revealed?`<div class="verdict ${real?'t':'f'}">${real?'REAL':'FAKE'}</div>${real?'':`<div class="ans"><span class="ga" lang="ga">${esc(e.ga)}</span> = ${esc(e.en)}</div>`}
+        <div class="award">${G.teams.map((t,i)=>`<button class="btn" type="button" data-a="${i}">+100 ${esc(t.name)}</button>`).join('')}<button class="btn ghost" type="button" data-a="next">Next ›</button></div>
+        <p class="hint">Award every team that got it right, then press Next.</p>`
+      :`<div class="award"><button class="btn" type="button" id="rev">Reveal (Space)</button><button class="btn ghost" type="button" id="stop">End round</button></div>`}`;
+      if(!revealed){$('#rev').onclick=()=>{revealed=true;draw()};$('#stop').onclick=()=>{close();board()}}
+      else $('#qbox').querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{if(b.dataset.a==='next'){next();return}G.teams[+b.dataset.a].score+=100;b.disabled=true;b.textContent='✓ '+b.textContent;drawScores()});
+      spaceFn=()=>{if(!revealed){revealed=true;draw()}};
+    };
+    $('#ov').hidden=false;draw();
+  };
+  next();
+}
+
+/* ---------- Final round ---------- */
+function finalRound(){
+  const cat=G.cats[Math.floor(Math.random()*G.cats.length)];
+  let step='wager',wagers=G.teams.map(()=>0),marks=G.teams.map(()=>null),e=null;
+  const draw=()=>{
+    if(step==='wager'){
+      $('#qbox').innerHTML=`<div class="k">Final round</div><div class="q" style="font-size:clamp(34px,5vw,64px)">Category: ${esc(cat)}</div>
+      <div class="hint">Each team secretly writes a wager, from 0 up to their score. The host types them in.</div>
+      <div class="wager">${G.teams.map((t,i)=>`<label>${esc(t.name)} (max ${Math.max(0,t.score)})<input type="number" min="0" max="${Math.max(0,t.score)}" value="0" data-i="${i}"></label>`).join('')}</div>
+      <div class="award"><button class="btn" id="showQ" type="button">Show the question ›</button><button class="btn ghost" id="cx" type="button">Cancel</button></div>`;
+      $('#cx').onclick=()=>{close()};
+      $('#showQ').onclick=()=>{$('#qbox').querySelectorAll('input').forEach(inp=>{const i=+inp.dataset.i;wagers[i]=Math.max(0,Math.min(Math.max(0,G.teams[i].score),Math.floor(+inp.value||0)))});e=pick(cat);step='q';draw()};
+    }else if(step==='q'||step==='rev'){
+      $('#qbox').innerHTML=`<div class="k">Final round · ${esc(cat)}</div><div class="hint">Write down the Irish for:</div><div class="q en">${esc(e.en)}</div>
+      ${step==='rev'?`<div class="q ga" lang="ga" style="color:var(--gold)">${esc(e.ga)}</div><div class="say">${e.say?esc('say: '+e.say):''}</div>
+        <div class="wager">${G.teams.map((t,i)=>`<div><b>${esc(t.name)}</b> · wager ${wagers[i]}<div class="mark"><button type="button" class="y" data-i="${i}" data-m="1" aria-pressed="${marks[i]===1}">Right</button><button type="button" class="n" data-i="${i}" data-m="0" aria-pressed="${marks[i]===0}">Wrong</button></div></div>`).join('')}</div>
+        <div class="award"><button class="btn" id="fin2" type="button">Apply and finish ›</button></div>`
+      :`<div class="award"><button class="btn" id="rev" type="button">Reveal (Space)</button></div><p class="hint">Close spellings? The host decides. Fadas (accents) can be forgiven.</p>`}`;
+      if(step==='q'){$('#rev').onclick=()=>{step='rev';draw()};spaceFn=()=>{step='rev';draw()}}
+      else{spaceFn=null;
+        $('#qbox').querySelectorAll('.mark button').forEach(b=>b.onclick=()=>{marks[+b.dataset.i]=+b.dataset.m;draw()});
+        $('#fin2').onclick=()=>{G.teams.forEach((t,i)=>{if(marks[i]===1)t.score+=wagers[i];else if(marks[i]===0)t.score-=wagers[i]});close();winner()};
+      }
+    }
+  };
+  $('#ov').hidden=false;spaceFn=null;draw();
+}
+function winner(){
+  drawScores();
+  const top=Math.max(...G.teams.map(t=>t.score));const w=G.teams.filter(t=>t.score===top);
+  $('#stage').innerHTML=`<div class="panel" style="text-align:center"><div class="hint">Comhghairdeas! (Congratulations!)</div><div class="win">${esc(w.map(t=>t.name).join(' & '))}</div><p style="font-size:24px">${top} points</p>
+  <div class="row" style="justify-content:center"><button class="btn" id="again" type="button">New game, same teams</button><button class="btn ghost" id="back" type="button">Back to board</button></div></div>`;
+  $('#again').onclick=()=>{G.teams.forEach(t=>t.score=0);G.done={};G.used=new Set();board()};
+  $('#back').onclick=board;
+}
+setup();
+}
+</script>
+</body>
+</html>
